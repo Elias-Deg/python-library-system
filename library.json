@@ -1,0 +1,23 @@
+{
+    "books": [
+        {
+            "title": "Book1",
+            "author": "Author1",
+            "isbn": "1234",
+            "is_available": false
+        }
+    ],
+    "users": [
+        {
+            "name": "User1",
+            "email": "user1@email.com",
+            "user_id": 2031228299184,
+            "borrowed_books": [
+                {
+                    "book_id": "1234",
+                    "due_date": "2026-03-24"
+                }
+            ]
+        }
+    ]
+}
